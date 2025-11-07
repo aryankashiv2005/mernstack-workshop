@@ -1,0 +1,42 @@
+<html>
+  <head>
+    <title>Food Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript" src="script1.js"></script>
+    </head>
+
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="header-title">HEALTHY DIET RESTAURANT</div>
+        <form action="/logout" method="post" style="margin:0;">
+        <button type="submit" style="background:none;border:none;padding:0;">
+        <img src="logout.png" alt="Logout" title="Logout">
+        </button>
+        </form>
+      </div>
+    </header>
+		
+		<main class='container'>
+		<h3 style='float:right'>Welcome <%=data.name %><br> 
+		Credits: <%=data.credits %></h3>
+		<div>
+		<form action=/order method=post>
+			<table border=0 style='height:50%'>
+			<tr><th colspan=4><h2>Menu</h2></th></tr>
+			<tr><th colspan=4><h2>Get 20% discount and +2 credits on every Healthy item.<br>Lose 5 credits on every Junk Food item.</h2></th></tr>
+			<%data.itemInfo.forEach(item=> { %>
+			<tr>
+				<td style='padding:0px;'><input type=checkbox name=order value=<%=item.id%> id=c_<%=item.id%> onclick=change(this.value)></td>
+				<td style='padding:0px;'><%=item.name%>(<%=item.type%>)</td>
+				<td style='padding:0px;'>Rs. <%=item.price%></td>
+				<td style='padding:0px;'> <input type=number name=q_<%=item.id%> value=0 disabled id=t_<%=item.id%> required></td>
+			</tr>
+			<% }); %>
+			<tr><th colspan=4 ><input type=submit value=OK></th></tr>
+		</form>
+		</div>
+		</table>
+		</main>
+	</body>
+</html>

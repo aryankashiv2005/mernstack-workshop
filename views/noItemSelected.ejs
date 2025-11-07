@@ -1,0 +1,26 @@
+<html>
+  <head>
+    <title>Order Summary</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="header-title">HEALTHY DIET RESTAURANT</div>
+        <form action="/logout" method="post" style="margin:0;">
+          <button type="submit" style="background:none;border:none;padding:0;">
+            <img src="logout.png" alt="Logout" title="Logout">
+          </button>
+        </form>
+      </div>
+    </header>
+<main class='container'>
+<h2 style="float:right">Welcome <%=data.name %></h2><br>
+<table>
+<tr><th><h2>Order Summary</h2>
+<tr><th><h2 style="color:red">No item selected</h2></th></table>
+<div align="center"><br><a href="/showMenu">Place Another Order</a></div>
+</main>
+</body>
+</html>

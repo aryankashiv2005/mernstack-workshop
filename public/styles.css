@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    border-radius: 16px;
+    padding: 10px 50px;
+    text-align: center;
+    width: 700px;
+    margin-top:70px;
+    animation: fadeIn 0.8s ease;
+}
+
+.restaurant-header {
+    background: #28a745;
+    color: white;
+    padding: 18px 0;
+    margin: -40px -50px 30px -50px;
+    border-radius: 16px 16px 0 0;
+    font-size: 26px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+h2 {
+    color: #00796b;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    text-align:center;
+}
+
+input:focus {
+    border-color: #00acc1;
+    box-shadow: 0 0 5px rgba(0,188,212,0.5);
+    outline: none;
+}
+
+button {
+    width: 50%;
+    padding: 12px;
+    background-color: #28a745;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+a {
+    color: #00796b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 8px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: #28a745;
+        color: white;
+        padding: 15px 30px;
+        font-family: Arial, sans-serif;
+        font-size: 24px;
+        font-weight: bold;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+      }
+
+/* Container for positioning */
+      .header-container {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end; /* Aligns logout button to right */
+      }
+
+/* Center title using absolute positioning */
+      .header-title {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+      }
+
+header img {
+        width: 60px;
+        height: 40px;
+	margin-right: 40px;
+        cursor: pointer;
+        border-radius: 50%;
+        transition: transform 0.2s;
+      }
+
+header img:hover {
+        transform: scale(1.1);
+      }
